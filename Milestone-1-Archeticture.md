@@ -10,7 +10,7 @@
 
 Database containts table *table_events* with following columns:
 
-`_id | creation_time | alert_time | text`
+`_id | created_at | alert_at | text`
 
 SQL script for creating this table is
 
