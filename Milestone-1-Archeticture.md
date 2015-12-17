@@ -22,3 +22,5 @@ SELECT * from table_events;
 ```
 
 Datetime is stored as ISO8601 strings ("YYYY-MM-DD HH:MM:SS.SSS"). For details look [here](https://www.sqlite.org/datatype3.html)
+
+Getting records from database uses (reactive approach)[http://beust.com/weblog/2015/06/01/easy-sqlite-on-android-with-rxjava/]
