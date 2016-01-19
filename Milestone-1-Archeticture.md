@@ -4,7 +4,6 @@
 
 * List of events are stored in local SQLite database
 * Events are set using system alarm
-* Calendar representation of all events uses standard Calendar View
 
 ### Database
 
