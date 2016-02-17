@@ -5,6 +5,7 @@
 * Notifiers are stored locally on the device
 * [FireBase](https://www.firebase.com/) service is used for exchanging messages 
 * [SharedPreferences](https://developer.android.com/intl/ru/reference/android/content/SharedPreferences.html) is used for storing settings 
+* [Prove](https://getprove.com) is used for phone number verification through SMS
 
 ### Registration
 
