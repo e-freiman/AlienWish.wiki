@@ -1,1 +1,5 @@
-# Archeticture
+# Architecture
+
+## Key decisions
+
+
